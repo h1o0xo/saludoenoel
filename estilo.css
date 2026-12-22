@@ -140,8 +140,8 @@ h1, h2, h3, .marca, .carta-assina, .oferta-titulo {
 /* Video moldura */
 .video-moldura {
   position: relative;
-  width: 260px;
-  max-width: 82%;
+  width: 280px;
+  max-width: 86%;
   aspect-ratio: 9 / 16;
   margin: 0 auto 20px;
   border-radius: 22px;
@@ -151,32 +151,10 @@ h1, h2, h3, .marca, .carta-assina, .oferta-titulo {
   background: #000;
 }
 .video-iframe {
-  position: absolute;
-  top: 48%;
-  left: 50%;
-  width: 138%;
-  height: 138%;
-  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
   border: 0;
   display: block;
-}
-.video-bloqueio-topo {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 56px;
-  z-index: 4;
-  background: transparent;
-}
-.video-bloqueio-base {
-  position: absolute;
-  bottom: 0;
-  right: 0;
-  width: 140px;
-  height: 52px;
-  z-index: 4;
-  background: transparent;
 }
 .selo-video {
   position: absolute;

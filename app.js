@@ -540,8 +540,8 @@
       </li>
     `;
 
-    document.getElementById('ir-checkout').textContent = `Quiero el video de ${nome} por US$ 9,90`;
-    document.getElementById('ir-checkout-2').textContent = `Quiero el video de ${nome} por US$ 9,90`;
+    document.getElementById('ir-checkout').textContent = `Quiero el video de ${nome} por US$ 6,90`;
+    document.getElementById('ir-checkout-2').textContent = `Quiero el video de ${nome} por US$ 6,90`;
     document.getElementById('recebe-titulo').textContent = `${nome} recibe:`;
     document.getElementById('recebe-video').innerHTML = `<b>El video completo, hecho solo para ${nome}.</b> Casi 2 minutos de Papá Noel hablando directo con ${state.sexo === 'Niña' ? 'ella' : 'él'}, por su nombre, y contando todo lo que respondiste.`;
     document.getElementById('cert-nome').textContent = nome;
