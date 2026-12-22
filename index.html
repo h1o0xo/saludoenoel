@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Aló de Papá Noel — Video Personalizado</title>
+  <meta name="description" content="Papá Noel dice el nombre de tu hijo en un video solo para él. Escucha su voz diciendo su nombre antes de pagar.">
+  <meta name="theme-color" content="#8E1418">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <canvas id="neve" class="neve-global" aria-hidden="true"></canvas>
+
+  <!-- TELA 1: HOME -->
+  <div id="tela-home" class="tela ativa">
+    <header class="topo">
+      <span class="marca">Aló <em>de</em> Papá&nbsp;Noel</span>
+      <p class="contagem">🎄 Faltan <strong>4 días</strong> para&nbsp;Navidad</p>
+    </header>
+
+    <div class="luzes" aria-hidden="true">
+      <svg viewBox="0 0 404 34" preserveAspectRatio="none">
+        <path d="M0 3 Q67.3 27 134.7 3 Q202.0 27 269.3 3 Q336.7 27 404.0 3" fill="none" stroke="#1E3326" stroke-width="1.6"></path>
+        <g class="lampada" style="animation-delay:0.0s" transform="translate(30 12)"><ellipse cy="9.5" rx="4.2" ry="6.2" fill="#FF4D4D"></ellipse></g>
+        <g class="lampada" style="animation-delay:0.4s" transform="translate(67 16)"><ellipse cy="9.5" rx="4.2" ry="6.2" fill="#FFD05A"></ellipse></g>
+        <g class="lampada" style="animation-delay:0.8s" transform="translate(105 12)"><ellipse cy="9.5" rx="4.2" ry="6.2" fill="#3EDB8A"></ellipse></g>
+        <g class="lampada" style="animation-delay:1.2s" transform="translate(164 12)"><ellipse cy="9.5" rx="4.2" ry="6.2" fill="#62C9FF"></ellipse></g>
+        <g class="lampada" style="animation-delay:0.2s" transform="translate(202 16)"><ellipse cy="9.5" rx="4.2" ry="6.2" fill="#FF4D4D"></ellipse></g>
+        <g class="lampada" style="animation-delay:0.6s" transform="translate(240 12)"><ellipse cy="9.5" rx="4.2" ry="6.2" fill="#FFD05A"></ellipse></g>
+        <g class="lampada" style="animation-delay:1.0s" transform="translate(299 12)"><ellipse cy="9.5" rx="4.2" ry="6.2" fill="#3EDB8A"></ellipse></g>
+        <g class="lampada" style="animation-delay:1.4s" transform="translate(337 16)"><ellipse cy="9.5" rx="4.2" ry="6.2" fill="#62C9FF"></ellipse></g>
+        <g class="lampada" style="animation-delay:0.5s" transform="translate(374 12)"><ellipse cy="9.5" rx="4.2" ry="6.2" fill="#FF4D4D"></ellipse></g>
+      </svg>
+    </div>
+
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Papá&nbsp;Noel llama a tu niño por su nombre, en un video solo para&nbsp;él</h1>
+
+        <div class="video-moldura">
+          <iframe
+            src="https://docs.google.com/videos/d/1dn7Xp4729qvstgVCG5lx1Cfcm9IvGVV5RYv8_-2Yn9o/play?usp=sharing"
+            class="video-iframe"
+            title="Video de Papá Noel"
+            allow="autoplay"
+            loading="eager">
+          </iframe>
+          <div class="video-bloqueio-topo" aria-hidden="true"></div>
+          <div class="video-bloqueio-base" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-nome">
+          <label for="hero-in-nome">¿Cuál es el nombre de tu&nbsp;niño o niña?</label>
+          <input class="campo" id="hero-in-nome" autocomplete="off" autocapitalize="words" placeholder="Escribe el primer nombre">
+          <div class="sugestoes" id="hero-sug"></div>
+        </div>
+
+        <p class="sub">En casi 2 minutos de video, lo llama por su nombre 3 veces, dice su edad, las cosas buenas que hizo este año y hasta la travesura que solo la familia&nbsp;sabe.</p>
+        <p class="sub sub-uso">Lo envías por WhatsApp a la familia o lo pones en la TV en la noche de&nbsp;Navidad.</p>
+        <p class="publico">Para mamás, papás, abuelos y padrinos de niños de 1 a 12&nbsp;años.</p>
+
+        <button class="btn btn-ouro" data-acao="comecar" id="hero-cta" type="button">Hacer el video con su&nbsp;nombre</button>
+        <p class="micro">Toma 2 minutos. Escuchas a Papá&nbsp;Noel decir su nombre antes de&nbsp;pagar.</p>
+
+        <ul class="selos">
+          <li><span class="selo-ic" aria-hidden="true">🎬</span>Video de casi 2&nbsp;minutos</li>
+          <li><span class="selo-ic" aria-hidden="true">📲</span>Para WhatsApp y para la&nbsp;TV</li>
+          <li><span class="selo-ic" aria-hidden="true">🛡️</span>Garantía de 7&nbsp;días</li>
+        </ul>
+
+        <div class="pv-linha">
+          <span>💬</span>
+          <span><b>“¡Sí lo recibí! No tardó nada. ¡A mi sobrina le encantó!”</b><br><small>Comentario en Instagram</small></span>
+        </div>
+      </div>
+      <div class="hero-borda" aria-hidden="true"></div>
+    </section>
+
+    <section class="bloco como">
+      <h2>Cómo funciona</h2>
+      <ol class="passos">
+        <li><span class="num">1</span><div><strong>Cuentas cómo fue su&nbsp;año.</strong>Solo toca las respuestas: quién envía el mensaje, la edad, de qué se enorgullecen, qué es lo que más le&nbsp;gusta.</div></li>
+        <li><span class="num">2</span><div><strong>Escuchas a Papá&nbsp;Noel decir su nombre antes de&nbsp;pagar.</strong>Y ves lo que pasa en cada escena del&nbsp;video.</div></li>
+        <li><span class="num">3</span><div><strong>Llega a tu WhatsApp y correo en&nbsp;minutos.</strong>Para verlo en el celular, enviarlo por WhatsApp o ponerlo en la&nbsp;TV.</div></li>
+      </ol>
+    </section>
+
+    <section class="bloco pv-sec" style="padding-top:8px">
+      <h2>Quién ya lo&nbsp;recibió</h2>
+      <p class="pv-conta">Más de 4 mil videos entregados esta&nbsp;Navidad</p>
+      <div class="pv">
+        <div class="pv-card">
+          <p>“A mi hijo le encantó, sus ojos brillaban, sonreía sin parar. No podía creer que era para él, me dio un abrazo tan lindo. Valió muchísimo la&nbsp;pena.”</p>
+          <span class="pv-de"><span class="pv-ig"></span>Comentario en Instagram</span>
+        </div>
+        <div class="pv-card">
+          <p>“Yo lo compré y el video es buenísimo, muy bien hecho, pueden confiar, recibí el video&nbsp;perfecto.”</p>
+          <span class="pv-de"><span class="pv-ig"></span>Comentario en Instagram</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloco fala">
+      <h2>Qué dice Papá&nbsp;Noel en el&nbsp;video</h2>
+      <ul class="lista-check">
+        <li>Su nombre, 3&nbsp;veces</li>
+        <li>Su edad</li>
+        <li>Quién envió el mensaje: mamá, papá,&nbsp;abuela…</li>
+        <li>Las cosas buenas que hizo este&nbsp;año</li>
+        <li>Lo que más le&nbsp;gusta</li>
+        <li>Su travesura, si tiene, contada entre&nbsp;risas</li>
+        <li>Su misión secreta de&nbsp;Navidad</li>
+      </ul>
+    </section>
+
+    <section class="bloco exemplo">
+      <h2>Un pedacito de lo que&nbsp;dice</h2>
+      <div class="carta">
+        <p class="carta-texto">“¡Jo, jo, jo! ¡Mira nada más! Llegó una cartita muy especial aquí al Polo Norte. ¡Hola, Miguel! Fue mamá quien me escribió, contándome todo sobre ti. (…) ¡Ya tienes cinco años! ¡Ya dejaste el chupete! (…) ¡Y yo sé que te encanta dibujar y&nbsp;pintar!”</p>
+        <span class="carta-assina">Papá&nbsp;Noel</span>
+      </div>
+      <p class="exemplo-nota">Ejemplo con el nombre Miguel. Cada frase sale de las respuestas que tú&nbsp;des.</p>
+    </section>
+
+    <section class="bloco ancora">
+      <p class="ancora-forte">Tu niño escucha su propio nombre y se queda sin&nbsp;palabras.</p>
+      <p>Después pide verlo otra vez. Y se lo quiere mostrar a la abuela, a los padrinos y a la&nbsp;maestra.</p>
+      <p class="ancora-fase">Esta etapa de creer en Papá&nbsp;Noel pasa rápido. Este año, todavía&nbsp;cree.</p>
+    </section>
+
+    <section class="bloco recebe">
+      <h2>Qué llega a tu WhatsApp y a tu&nbsp;correo</h2>
+      <ul class="lista-check">
+        <li>El video de casi 2 minutos, con su nombre 3&nbsp;veces</li>
+        <li>En el celular, en WhatsApp o en la&nbsp;TV</li>
+        <li>Certificado con su nombre, para&nbsp;imprimir</li>
+        <li>Carta de Papá&nbsp;Noel con su nombre, para&nbsp;imprimir</li>
+      </ul>
+    </section>
+
+    <section class="bloco faq">
+      <h2>Preguntas</h2>
+      <details><summary>¿Es video o solo&nbsp;audio?</summary><p>Es video. Papá&nbsp;Noel aparece en su sillón, junto a la chimenea, y habla con tu niño por su nombre durante casi 2&nbsp;minutos.</p></details>
+      <details><summary>¿Se puede enviar por&nbsp;WhatsApp?</summary><p>Sí. Descargas el video en tu celular y lo mandas al grupo de la familia como cualquier otro video. Y también lo puedes poner en la&nbsp;TV.</p></details>
+      <details><summary>¿Funciona con cualquier&nbsp;nombre?</summary><p>Sí. Escribes el nombre y escuchas a Papá&nbsp;Noel diciéndolo al instante, antes de pagar. Si la voz de ese nombre no sale al momento, sigues normal y Papá&nbsp;Noel lo graba después del&nbsp;pago.</p></details>
+      <details><summary>¿En cuánto tiempo&nbsp;llega?</summary><p>Normalmente en pocos minutos, a tu WhatsApp y a tu correo. Revisa que hayas escrito ambos bien: así el video llega más&nbsp;rápido.</p></details>
+      <details><summary>¿Y si no me&nbsp;gusta?</summary><p>Tienes 7 días de garantía. Nos envías un correo y te devolvemos el&nbsp;dinero.</p></details>
+      <details><summary>¿Qué datos piden del&nbsp;niño?</summary><p>Solo el primer nombre y las respuestas del cuestionario. Nada de fotos. Borramos todo después de&nbsp;Navidad.</p></details>
+    </section>
+
+    <section class="bloco final">
+      <button class="btn btn-vermelho" data-acao="comecar" type="button">Hacer el vídeo con su&nbsp;nombre</button>
+    </section>
+
+    <footer class="rodape">
+      <span class="marca marca-p">Aló <em>de</em> Papá&nbsp;Noel</span>
+      <nav><a href="#privacidad">Privacidad</a><a href="#terminos">Términos</a><a href="#contacto">Contacto</a></nav>
+    </footer>
+
+    <div class="barra-fixa escondida" id="barra-fixa">
+      <button class="btn btn-ouro" data-acao="comecar" type="button">Hacer el video con su&nbsp;nombre</button>
+    </div>
+  </div>
+
+  <!-- TELA 2: QUIZ (11 PASOS) -->
+  <div id="tela-quiz" class="tela">
+    <div class="quiz-topo">
+      <button class="voltar" id="voltar" type="button" aria-label="Volver"><span aria-hidden="true">‹</span> Volver</button>
+      <div class="progresso"><div class="progresso-barra" id="progresso"></div></div>
+      <span class="passo-txt" id="passo-txt">1/11</span>
+      <button class="som-bt" id="som" type="button" aria-label="Sonidos">🔔</button>
+    </div>
+    <div class="quiz-corpo" id="quiz-corpo"></div>
+  </div>
+
+  <!-- TELA 3: OFERTA PERSONALIZADA -->
+  <div id="tela-oferta" class="tela">
+    <header class="topo topo-claro">
+      <span class="marca">Aló <em>de</em> Papá&nbsp;Noel</span>
+      <button class="musica-bt" id="musica-bt" type="button" aria-label="Desactivar música" aria-pressed="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 18V5l11-2v13"></path>
+          <circle cx="6" cy="18" r="3"></circle>
+          <circle cx="17" cy="16" r="3"></circle>
+          <path class="risco" d="M3 3l18 18"></path>
+        </svg>
+      </button>
+    </header>
+
+    <section class="oferta">
+      <figure class="placa">
+        <img src="papai-noel-placa.jpg" alt="Papá Noel sosteniendo un cartel con el nombre del niño" id="placa-img">
+        <span class="placa-nome" id="placa-nome">Mateo</span>
+      </figure>
+
+      <h2 class="oferta-titulo" id="oferta-titulo"></h2>
+      <ol class="destaques" id="destaques"></ol>
+
+      <div class="preco-box">
+        <p class="preco-de">De <s>US$&nbsp;24,90</s> por <span class="selo-desc">−60%</span></p>
+        <div class="preco"><span class="rs">US$</span>9<span class="cent">,90</span></div>
+        <p class="preco-sub">Pago único • Entrega digital inmediata</p>
+        <p class="preco-ancora">El precio de un detalle pequeño que se acaba rápido. El mensaje de Papá&nbsp;Noel queda guardado en tu celular para&nbsp;siempre.</p>
+
+        <!-- Link de checkout -->
+        <a href="https://pay.cakto.com.br/38tyway_1524884" class="btn btn-verde" id="ir-checkout">Quiero el video por US$&nbsp;9,90</a>
+
+        <div class="seguranca">
+          <div class="selo-garantia" aria-hidden="true"><span>7</span><small>días</small></div>
+          <p><strong>Garantía de 7&nbsp;días:</strong> si no te gusta, te devolvemos el dinero.<br>Llega a tu WhatsApp y a tu correo en&nbsp;minutos.</p>
+        </div>
+      </div>
+
+      <div class="presente">
+        <h3 id="recebe-titulo"></h3>
+        <ul class="lista-check recebe-lista">
+          <li id="recebe-video"></li>
+          <li><b>En el celular, en WhatsApp o en la TV.</b> Ponlo en la sala y véanlo todos juntos, cuantas veces&nbsp;quieran.</li>
+          <li><b>El Certificado de la Lista de los Niños Bien Portados 2026</b> con su nombre y las cosas buenas que hizo este año, listo para&nbsp;imprimir.</li>
+          <li><b>La carta de Papá&nbsp;Noel</b> con su nombre, para imprimir y guardar junto con el&nbsp;certificado.</li>
+        </ul>
+      </div>
+
+      <figure class="cert-amostra">
+        <div class="cert-quadro">
+          <img src="certificado-modelo.jpg" alt="Certificado Oficial de Papá Noel" class="cert-bg">
+          <div class="cert-selo-aprobado" aria-hidden="true">
+            <span>★ ★ ★</span>
+            <strong>APROBADO</strong>
+            <span>2026</span>
+          </div>
+          <div class="cert-conteudo">
+            <div class="cert-titulo-mini">ALÓ DE PAPÁ NOEL</div>
+            <div class="cert-sub-mini">Lista de los Niños Bien Portados 2026</div>
+            <div class="cert-certifica">Papá Noel certifica que</div>
+            <span class="cert-nome" id="cert-nome">Mateo</span>
+            <div class="cert-lista-intro">está en la lista de esta Navidad. En 2026:</div>
+            <ul class="cert-orgulhos" id="cert-orgulhos"></ul>
+            <div class="cert-missao" id="cert-missao"></div>
+            <div class="cert-assinaturas">
+              <div><span class="cert-firma">Papá Noel</span><small>Polo Norte</small></div>
+              <div><span class="cert-firma">Los Duendes</span><small>Taller de juguetes</small></div>
+            </div>
+          </div>
+        </div>
+        <figcaption id="cert-legenda"></figcaption>
+      </figure>
+
+      <details class="roteiro-todo">
+        <summary id="roteiro-titulo"></summary>
+        <div class="carta carta-pautada">
+          <div class="cenas-lista" id="carta-texto"></div>
+        </div>
+      </details>
+
+      <button class="link" id="conferir" type="button">Revisar lo que&nbsp;contaste</button>
+
+      <div class="pv" style="margin:6px auto 14px">
+        <div class="pv-card">
+          <p>“¡Amé mi video y es real, entregan todo tal cual! Mi hijo quedó fascinado y recibí el video&nbsp;rapidísimo.”</p>
+          <span class="pv-de"><span class="pv-ig"></span>Comentario en Instagram</span>
+        </div>
+      </div>
+
+      <a href="https://pay.cakto.com.br/38tyway_1524884" class="btn btn-verde" id="ir-checkout-2">Quiero el video por US$&nbsp;9,90</a>
+      <p class="pv-emp">Entrega digital inmediata<br>Garantía de 7&nbsp;días</p>
+    </section>
+
+    <footer class="rodape">
+      <span class="marca marca-p">Aló <em>de</em> Papá&nbsp;Noel</span>
+      <nav><a href="#privacidad">Privacidad</a><a href="#terminos">Términos</a><a href="#contacto">Contacto</a></nav>
+    </footer>
+  </div>
+
+  <!-- MODAL REVISÃO -->
+  <div class="modal" id="modal-conferir" hidden>
+    <div class="modal-caixa">
+      <h3>Lo que&nbsp;contaste</h3>
+      <p class="conferir-dica">El video se arma con estas respuestas. ¿Quieres cambiar alguna? Toca en corregir.</p>
+      <dl id="resumo"></dl>
+      <button class="btn btn-vermelho" id="fechar-conferir" type="button">Todo está&nbsp;bien</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
